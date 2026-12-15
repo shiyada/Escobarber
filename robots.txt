@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://escobarber.in/sitemap.xml
